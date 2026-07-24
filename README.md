@@ -67,6 +67,9 @@ Add screenshots of your website here.
 
 Contributions are welcome! Feel free to fork the repository and submit a pull request.
 
+## 📄 Deployed Website
+https://koushik3112.github.io/Bakery-Shop/
+
 ## 📄 License
 
 This project is licensed under the MIT License.
